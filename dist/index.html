@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6ee"><link rel="icon" href="data:,">
+<title>周末看房拼线 · 棠里房产</title><style>*{box-sizing:border-box}
+:root{--ink:#153e37;--quiet:#536e67;--line:#d7ded4;--coral:#bf4622;--paper:#f6f6ee}
+body{margin:0;background:var(--paper);font:15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+h1,h2,p,ol{margin:0;padding:0}ol{list-style:none}h2{font-size:19px;letter-spacing:.03em}
+button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;padding:0}
+button:focus-visible{outline:3px solid #0a6899;outline-offset:3px}
+.wrap{width:min(1120px,92%);margin:auto}.spread,.brand,.area,.rules,.legend,#reset{display:flex;align-items:center}.spread{justify-content:space-between}
+header{border-bottom:1px solid var(--line)}header .wrap{height:74px}.brand svg{width:38px}.brand b{font-size:21px;letter-spacing:.06em;margin:0 18px 0 10px}
+.brand span{border-left:1px solid #b9c9bf;color:var(--quiet);padding-left:18px;font-size:14px}
+.area{gap:6px;font-weight:600}.area svg,.rules svg,#reset svg{width:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.area svg{color:var(--coral)}
+.intro{margin:35px auto 26px;align-items:flex-end}
+h1{font-size:39px;letter-spacing:.03em;line-height:1.25}.intro p{color:var(--quiet);margin-top:9px}.rules{font-size:14px;gap:11px;padding-bottom:3px}.rules i{width:1px;background:#aabcb0;height:12px}.rules svg{color:#517665}
+.planner{display:grid;grid-template-columns:340px 1fr;gap:20px}
+section{min-width:0;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 3px 1px #26463708}
+.settings{padding:22px 22px 18px;display:flex;flex-direction:column}
+#reset{gap:4px;min-height:32px;font-size:14px;color:var(--quiet)}#reset:hover{color:var(--coral)}
+#choices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 20px}
+#choices button{border-radius:12px;border:1px solid #c4d1cc;background:#fff;height:51px;font-weight:600}
+#choices button:hover{border-color:var(--coral)}
+#choices [aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#fff;box-shadow:0 3px 0 #8e321b}
+#result{background:#154c42;color:#d4eee2;border-radius:16px;padding:23px 22px 20px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.totals{align-items:flex-end}.totals b,#count{display:block;color:white;line-height:1.12}.totals b{font-size:25px;margin-top:6px}.ending{text-align:right;padding-bottom:7px}
+#count{font-size:25px}#count span{font:600 76px/1 Arial,sans-serif;color:#ffda80;margin-right:7px}
+.meter{margin:20px 0 9px;height:10px;border-radius:10px;background:repeating-linear-gradient(120deg,#638e83 0 2px,#3d7169 2px 6px);overflow:hidden}
+#fill{height:100%;background:#ffda80;display:block;border-radius:10px}
+.balance{font-size:14px}.balance b{color:white}
+#tip{border-top:1px dashed #659286;padding-top:14px;margin-top:18px;font-size:14px;color:#ffe5a4}
+.route{overflow:hidden}.route>.spread{padding:23px 27px 17px}.legend{gap:20px;font-size:13px;color:var(--quiet)}
+.legend span:before{content:"";display:inline-block;width:9px;height:9px;border:2px solid var(--coral);border-radius:50%;margin-right:7px;vertical-align:-1px;background:var(--coral)}
+.legend span+span:before{border-color:#a4b4b0;background:white}
+.art svg{display:block;width:100%}
+#axis{isolation:isolate;display:grid;grid-template-columns:repeat(4,1fr);margin:15px 0 17px}
+#axis li{text-align:center;position:relative}
+#axis li+li:before{content:"";position:absolute;top:14px;right:50%;width:100%;border-top:3px dashed #bccbc3;z-index:-1}
+#axis li.scheduled:before{border-top:3px solid var(--coral)}
+#axis span{display:block;margin:0 auto 6px;border-radius:50%;width:31px;height:31px;background:#fff;border:2px solid #a4b4b0;font:700 13px/27px Arial;box-shadow:0 0 0 4px #fff}
+#axis .scheduled span{background:var(--coral);border-color:var(--coral);color:white}
+#axis b{display:block;font-size:16px}#axis small{display:block;font-size:13px;margin-top:3px;color:var(--quiet)}
+.skipped{color:#62756d}
+#breakdown{background:#f4f8f3;border-top:1px solid #e2eae1;padding:12px;text-align:center;color:#41665b;font-size:14px}
+.ledger{margin:20px 0 38px;padding:19px 26px 8px}.ledger>.spread{padding-bottom:13px}.ledger>.spread span{font-size:13px;color:var(--quiet)}
+#history li{display:grid;grid-template-columns:90px repeat(4,1fr);gap:12px;align-items:center;padding:13px 0;border-top:1px solid #e1e9e1;font-size:14px;color:var(--quiet)}
+#history em{font:inherit}#history li:first-child{color:var(--ink)}#history li:first-child em{color:var(--coral);font-weight:600}
+#history span:last-child{text-align:right}#history li b:before{content:"可用 " }#history li span:nth-child(3):before{content:"带看 "}#history li span:nth-child(4):before{content:"终点 "}
+@media(max-width:980px){
+.planner{grid-template-columns:300px 1fr;gap:14px}.wrap{width:94%}.settings{padding:16px}.route{display:flex;flex-direction:column;justify-content:space-between}
+#result{padding:16px}#count span{font-size:60px}.rules{gap:7px;font-size:13px}.intro p{font-size:14px}
+}
+@media(max-width:800px){
+.wrap{width:min(94%,620px)}header .wrap{height:54px}.brand svg{width:29px}.brand b{font-size:17px;margin:0 0 0 7px}.brand span,.intro p{display:none}.area{font-size:13px}
+.intro{margin:14px 0 11px;display:block}h1{font-size:28px}.rules{margin-top:8px;padding:0;font-size:13px;gap:8px}.rules svg{width:16px}
+.planner{grid-template-columns:1fr;gap:13px}section{border-radius:17px}h2{font-size:17px}.settings{padding:10px 15px 15px}
+#choices{margin:9px 0 14px;gap:9px}#choices button{height:44px}
+#result{display:grid;grid-template-columns:1fr 1fr;padding:15px 16px 12px;gap:0 12px;font-size:13px}
+.totals{grid-row:1/3;display:block}.ending{text-align:left;display:flex;gap:6px;align-items:center;padding:3px 0 0;font-size:12px}.totals b{font-size:14px;margin:0}
+#count{font-size:19px}#count span{font-size:46px}.balance{grid-column:2;grid-row:1;font-size:13px;display:grid;gap:5px;align-content:center}
+.balance span{display:flex;justify-content:space-between;gap:6px}.meter{grid-column:2;grid-row:2;margin:5px 0;height:8px}
+#tip{grid-column:1/-1;margin-top:9px;padding-top:8px;font-size:13px}
+.route>.spread{padding:13px 15px 10px}.legend{font-size:12px;gap:12px}.legend span:before{width:7px;height:7px;margin-right:4px}
+#axis{margin:10px 0 12px}#axis b{font-size:14px}#axis small{font-size:clamp(10px,3vw,13px)}#axis span{margin-bottom:3px;width:26px;height:26px;line-height:22px;font-size:12px}
+#axis li+li:before{top:12px}#breakdown{padding:10px 4px;font-size:13px}
+.ledger{margin:12px 0 12px;padding:13px 14px 3px}.ledger>.spread{padding-bottom:9px}.ledger>.spread span{font-size:11px}
+#history li{grid-template-columns:1fr 1.5fr .85fr 1.5fr 1.55fr;gap:2px;padding:10px 0;font-size:clamp(11px,3.2vw,14px)}
+#history li b:before,#history li span:nth-child(3):before,#history li span:nth-child(4):before{content:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap spread">
+  <div class="brand"><svg viewBox="0 0 44 40" aria-hidden="true"><path fill="currentColor" d="M1 16 16 3l15 13v20H20V23h-7v13H1z"/><path fill="#d96136" d="m20 5 5-4 17 15v20h-8V15z"/></svg><b id="brand"></b><span>带看助手</span></div>
+  <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22Q4 14 4 10a8 8 0 0 1 16 0q0 4-8 12Z"/><circle cx="12" cy="10" r="3"/></svg><span id="line"></span></div>
+</div></header>
+<main class="wrap">
+  <div class="intro spread">
+    <div><h1 id="title"></h1><p id="intro"></p></div>
+    <div class="rules">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
+      <span>每套 <b>30</b> 分钟</span><i></i><span>转场 <b>10</b> 分钟</span><i></i><span>末站免转场</span>
+    </div>
+  </div>
+  <div class="planner">
+    <section class="settings">
+      <div class="spread"><h2>可用时间</h2>
+        <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 1 5M3 5v6h6"/></svg>重置</button>
+      </div>
+      <div id="choices" role="group" aria-label="可用分钟"></div>
+      <div id="result" aria-live="polite" aria-atomic="true">
+        <div class="spread totals"><div>最多可带看<strong id="count"></strong></div><div class="ending">结束时间<b id="finish"></b></div></div>
+        <div class="meter" aria-hidden="true"><span id="fill"></span></div>
+        <div class="spread balance"><span>已用 <b id="used"></b></span><span>空余 <b id="spare"></b></span></div>
+        <p id="tip"></p>
+      </div>
+    </section>
+    <section class="route">
+      <div class="spread"><h2>看房路线</h2><div class="legend"><span>可带看</span><span>未安排</span></div></div>
+      <div class="art"><svg viewBox="0 0 960 316" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="河岸沿线四座住宅，沿步道由左向右依次带看">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bae3e3"/><stop offset="1" stop-color="#f6f2ce"/></linearGradient>
+  <linearGradient id="stream" x2="0" y2="1"><stop stop-color="#70bdba"/><stop offset="1" stop-color="#a2dcd4"/></linearGradient>
+  <pattern id="slates" width="9" height="8" patternUnits="userSpaceOnUse"><path d="M0 7H9 M4 0V7" stroke="#7e3933" stroke-width=".8" opacity=".4"/></pattern>
+  <pattern id="vertical" width="6" height="20" patternUnits="userSpaceOnUse"><rect width="6" height="20" fill="#d6a06c"/><path d="M1 0v20" stroke="#b97951"/></pattern>
+  <g id="pine"><path d="M0 0v-56" stroke="#674c38" stroke-width="5"/><path d="M-15-19Q-14-74 0-86Q14-73 16-18Q4-14-15-19" fill="#326f60"/><path d="M0-17V-86Q-14-74-15-19" fill="#53956e"/></g>
+  <g id="tree">
+    <path d="M-4-21C-38-15-36-49-20-54C-20-80 17-80 18-61C40-54 31-19 16-21Q6-19-4-21" fill="#839f54"/>
+    <path d="M-22-23Q8-16 15-55L17-62C42-52 32-16 11-19Q-14-15-22-23" fill="#5b8755"/>
+    <path d="M-24-44Q-24-51-16-52Q-16-63-7-65" fill="none" stroke="#b4c871" stroke-width="6" stroke-linecap="round"/>
+    <path d="M0 0v-51M0-31l13-12M0-39l-10-7" stroke="#584635" fill="none" stroke-width="3.5"/>
+  </g>
+  <g id="window">
+    <path fill="#fff6dd" d="M-2-2H21V32H-2z"/>
+    <path fill="#28565a" d="M0 0H19V29H0z"/>
+    <path fill="#709692" d="M1 25L16 1H4V25"/>
+    <path stroke="#fff6dd" stroke-width="2" d="M9 1v28M0 8H19M-4 31H23"/>
+    <path stroke="#bd895d" stroke-width="2" d="M-4 33H23"/>
+  </g>
+  <g id="deck">
+    <path d="M0 0H104V32H0" fill="#a96e49"/>
+    <path d="M7 0H95V32H7z" fill="#446e71"/>
+    <path d="M9 4H36L16 28H9M49 4H79L59 28H35" fill="#6f9593"/>
+    <path stroke="#fce4bc" stroke-width="3" d="M31 0v32M56 0v32M80 0v32"/>
+    <path d="M73 24q2-18 9-8q9-15 10 8" fill="#427556"/>
+    <path d="M-5 27H108V34H-5" fill="#fff5d5"/>
+    <path d="M-4 18H107M1 18V27M24 18V27M54 18V27M79 18V27M103 18V27" stroke="#23494a" stroke-width="2"/>
+  </g>
+  <g id="streetlamp">
+    <path d="M0 0V-50M-5-1H5" stroke="#265654" stroke-width="4"/>
+    <circle cy="-53" r="7" fill="#fff0be" stroke="#285252" stroke-width="2"/>
+  </g>
+  <g id="birds" fill="none" stroke="#407a76" stroke-width="2" stroke-linecap="round"><path d="M0 0q7-2 11 6q3-7 10-7M23-11q5-1 8 4q4-6 9-5"/></g>
+  <g id="cloud" fill="#fffdf1"><path d="M0 0q7-9 27-9q5-18 24-14q31-39 64 2q24-5 30 13l24 8z"/><path d="M-15 5H88L3 8z"/></g>
+  <g id="rail"><path d="M0 0H240M0-10H240M10-12V6M50-12V6M90-12V6M130-12V6M170-12V6M210-12V6" fill="none" stroke="#326459" stroke-width="3"/></g>
+</defs>
+<rect width="960" height="316" fill="url(#sky)"/>
+<circle cx="703" cy="65" r="43" fill="#ffce75"/>
+<use href="#cloud" x="22" y="77" opacity=".9"/><use href="#cloud" transform="translate(459 56) scale(.75)" opacity=".8"/><use href="#cloud" x="661" y="102"/><use href="#cloud" x="895" y="51"/>
+<use href="#birds" x="211" y="49"/><use href="#birds" x="621" y="82"/><use href="#birds" x="791" y="33"/>
+<path d="M0 167L43 149Q99 128 146 160Q210 99 272 138Q360 93 464 130Q550 76 627 128Q750 127 807 168Q912 126 960 140V256H0" fill="#9fc9bc"/>
+<path d="M0 194L192 184V141H217V178H234V126H258V163H305V189H421V131H443V149H464V103H486V119H494V170H514V152H554V185H677V147H700V132H712V109H730V156H759V140H779V190H887V119H923V163H944V89H960V249H0" fill="#8bb7aa"/>
+<path d="M0 202q42-44 93 0t102-3t110 6t141-13t176 8t133 1t104 0t101-9V265H0" fill="#62967a"/>
+<use href="#pine" transform="translate(40 253) scale(1.58)"/><use href="#pine" transform="translate(223 246) scale(1.2)"/><use href="#pine" transform="translate(474 247) scale(1.45)"/>
+<use href="#pine" transform="translate(687 255) scale(1.3)"/><use href="#pine" transform="translate(929 254) scale(1.5)"/>
+<!-- 栖桐里：红瓦双坡顶、暖黄外墙和条纹雨篷 -->
+<g transform="translate(53 84)">
+  <path d="M95 7h17v46H95" fill="#c67746"/><path d="M93 7h21v6H93" fill="#ffedc0"/>
+  <path d="M0 60H135V171H0" fill="#cd774d"/><path d="M0 64L40 13H99V171H0" fill="#f5bc79"/>
+  <path d="M0 55H134V68H0" fill="#b3593c" opacity=".48"/>
+  <path d="M-8 58L15 15H119L145 58" fill="#c35336"/><path d="M-8 58L15 15H119L145 58" fill="url(#slates)"/>
+  <path d="M64 58L41 15H119L145 58" fill="#803c32" opacity=".45"/>
+  <path d="M-6 58L28 14L66 58V69H-4" fill="#ffe3aa"/>
+  <path d="M-10 60L28 10L70 60H145" stroke="#843e29" stroke-width="6" fill="none"/>
+  <circle cx="28" cy="44" r="10" fill="#28565a" stroke="#fff1ce" stroke-width="4"/>
+  <use href="#window" x="17" y="74"/><use href="#window" x="60" y="74"/><use href="#window" x="107" y="74"/>
+  <path d="M-2 112H137V116H-2" fill="#ffebca"/>
+  <path d="M9 170v-41H76v41M103 169v-35a12 12 0 0 1 24 0v35" fill="#285554"/>
+  <path d="M43 132v38M8 153h68" stroke="#f5d099" stroke-width="3"/>
+  <path d="M8 121H76L83 137H0" fill="#fff8d6"/>
+  <path d="M7 121H17L13 137H0M27 121H36L35 137H24M47 121H56L59 137H47M67 121H76L83 137H71" fill="#da5639"/>
+</g>
+<!-- 白帆公馆：挑檐阳台和深色玻璃 -->
+<g transform="translate(285 43)">
+  <path d="M0 36H158V212H0" fill="#ccaf80"/>
+  <path d="M35 7h79v28H35" fill="url(#vertical)"/><path d="M32 4h85v8H32" fill="#f8eecb"/>
+  <path d="M0 30h39v182H0" fill="#fcf0cf"/><path d="M9 40H26V192H9" fill="#457276"/>
+  <path d="M9 67H26M9 101H26M9 135H26M9 169H26" stroke="#fff3d7" stroke-width="5"/>
+  <use href="#deck" x="38" y="34"/><use href="#deck" x="38" y="68"/><use href="#deck" x="38" y="102"/><use href="#deck" x="38" y="136"/>
+  <path d="M38 178h96v34H38" fill="#285255"/>
+  <path d="M56 181v31M82 181v31M111 181v31" stroke="#eee0c3" stroke-width="5"/>
+  <path d="M-7 29H164M27 174H151" stroke="#fffbde" stroke-width="9"/>
+</g>
+<!-- 青石庭：铜绿色折顶和弧券 -->
+<g transform="translate(520 82)">
+  <path d="M2 50H156V173H2" fill="#bd9263"/><path d="M2 50H119V173H2" fill="#ffdea3"/>
+  <path d="M-5 53L14 6H136L163 53Z" fill="#245b5b"/><path d="M-5 53L14 6H99L119 53Z" fill="#367572"/>
+  <path d="M8 53L24 6M26 53L36 6M47 53L50 6M68 53L63 6M89 53L79 6M109 53L91 6" stroke="#215557" stroke-width="2"/>
+  <path d="M-4 55H162M10 6H140" stroke="#184c47" stroke-width="6"/>
+  <path d="M-3 61H160M-3 111H160" stroke="#fff0c9" stroke-width="6"/>
+  <path d="M37 48V25L59 10L82 25V48" fill="#ffe1ae"/>
+  <path d="M31 26L59 7L87 26" stroke="#204c48" stroke-width="6" fill="none"/>
+  <path d="M51 46V29H68V46" fill="#285453"/>
+  <use href="#window" x="12" y="70"/><use href="#window" x="50" y="70"/><use href="#window" x="88" y="70"/><use href="#window" x="127" y="70"/>
+  <path d="M11 173V138a13 13 0 0 1 26 0v35M46 173V138a13 13 0 0 1 26 0v35M81 173V138a13 13 0 0 1 26 0v35M126 173V138a10 10 0 0 1 20 0v35" fill="#285455" stroke="#fff6d6" stroke-width="4"/>
+</g>
+<!-- 云湾花园：错落退台住宅 -->
+<g transform="translate(766 60)">
+  <path d="M0 54H179V195H0" fill="#d98f5a"/>
+  <path d="M44 9H145V195H44" fill="#efbd81"/>
+  <path d="M109 9H145V195H109" fill="url(#vertical)"/>
+  <path d="M35 8H151M-7 55H182M0 102H179M0 147H179" stroke="#fff6d8" stroke-width="8"/>
+  <use href="#window" x="54" y="18"/><use href="#window" x="85" y="18"/>
+  <use href="#window" x="16" y="66"/><use href="#window" x="54" y="66"/><use href="#window" x="85" y="66"/><use href="#window" x="150" y="66"/>
+  <use href="#window" x="16" y="111"/><use href="#window" x="54" y="111"/><use href="#window" x="85" y="111"/><use href="#window" x="150" y="111"/>
+  <use href="#deck" x="4" y="157"/>
+  <path d="M121 22v117" stroke="#84523c" stroke-width="4"/>
+</g>
+<use href="#tree" transform="translate(5 255) scale(1.42)"/><use href="#tree" transform="translate(206 255) scale(1.15)"/><use href="#tree" transform="translate(259 255) scale(1.54)"/>
+<use href="#tree" transform="translate(454 255) scale(1.1)"/><use href="#tree" transform="translate(509 255) scale(.83)"/>
+<use href="#tree" transform="translate(696 255) scale(1.34)"/><use href="#tree" transform="translate(753 255) scale(.92)"/>
+<use href="#tree" transform="translate(942 255) scale(1.35)"/>
+<use href="#streetlamp" x="74" y="255"/><use href="#streetlamp" x="329" y="255"/><use href="#streetlamp" x="664" y="255"/><use href="#streetlamp" x="900" y="255"/>
+<path d="M0 255H960V284H0" fill="#ffda96"/>
+<path d="M0 256H960M0 275H960" stroke="#f5bd74" stroke-width="4"/>
+<use href="#rail" y="275"/><use href="#rail" x="240" y="275"/><use href="#rail" x="480" y="275"/><use href="#rail" x="720" y="275"/>
+<rect y="281" width="960" height="35" fill="url(#stream)"/>
+<path d="M0 283H960" stroke="#417a6b" stroke-width="6"/>
+<path d="M-6 293H72M25 300H42M97 309H170M184 294H226M201 301H291M367 292H453M402 298H437M521 305H599M603 293H673M733 295H764M770 306H814M852 298H966" stroke="#cef3db" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(271 291)">
+ <path d="M0 0H72L59 13H11" fill="#b95736"/><path d="M0 1H72" stroke="#fff6d7" stroke-width="6"/>
+ <path d="M32-3V-75" stroke="#1c5050" stroke-width="3"/>
+ <path d="M29-9H0L29-68M36-9V-65L65-9" fill="#fff9dd"/><path d="M36-37V-65L51-37" fill="#ed784a"/>
+</g>
+</svg>
+</div>
+      <ol id="axis" aria-label="沿途房源和各站看房时段"></ol>
+      <p id="breakdown"></p>
+    </section>
+  </div>
+  <section class="ledger">
+    <div class="spread"><h2>试算记录</h2><span>最新在前 · 重置后仅保留初始方案</span></div>
+    <ol id="history"></ol>
+  </section>
+</main>
+<script type="application/json" id="source">{"cases":[{"id":"short","minutes":70},{"id":"regular","minutes":100},{"id":"long","minutes":130}],"route":{"brand":"棠里房产","title":"周末看房拼线","line":"南岸滨河线","intro":"从第一套开始，看看你的时间够走到哪一站。","departure":"09:00","homes":["栖桐里","白帆公馆","青石庭","云湾花园"],"visit":30,"transfer":10}}</script>
+<script>// 只有在下一次看房和它之前的转场都放得下时，才占用时间。
+function plan(minutes, route) {
+  const slots = [];
+  let elapsed = 0;
+  for (const name of route.homes) {
+    const start = elapsed + (slots.length ? route.transfer : 0);
+    const end = start + route.visit;
+    if (end > minutes) break;
+    slots.push({ name, start, end });
+    elapsed = end;
+  }
+  const count = slots.length;
+  const spare = minutes - elapsed;
+  const need = count === route.homes.length ? 0 : route.visit + (count ? route.transfer : 0) - spare;
+  return { minutes, slots, count, elapsed, spare, need };
+}
+
+'use strict';
+const { route, cases } = JSON.parse(document.querySelector('#source').textContent);
+const $ = id => document.getElementById(id);
+const [hours, mins] = route.departure.split(':').map(Number);
+const pad = n => String(n).padStart(2, '0');
+const clock = offset => {
+  const t = hours * 60 + mins + offset;
+  return pad(Math.floor(t / 60)) + ':' + pad(t % 60);
+};
+const duration = n => n + '分钟';
+for (const key of ['brand', 'line', 'title', 'intro']) $(key).textContent = route[key];
+for (const item of cases) {
+  const option = document.createElement('button');
+  option.id = 'm' + item.minutes;
+  option.textContent = duration(item.minutes);
+  option.addEventListener('click', () => change(item));
+  $('choices').append(option);
+}
+function element(tag, text) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  return node;
+}
+function drawStops(current) {
+  $('axis').replaceChildren(...route.homes.map((name, i) => {
+    const li = document.createElement('li');
+    const slot = current.slots[i];
+    li.className = slot ? 'scheduled' : 'skipped';
+    li.append(element('span', pad(i + 1)), element('b', name),
+      element('small', slot ? clock(slot.start) + '–' + clock(slot.end) : '未安排'));
+    return li;
+  }));
+  const transfers = Math.max(0, current.count - 1);
+  $('breakdown').textContent = '看房 ' + duration(current.count * route.visit) +
+    ' ＋ 转场 ' + duration(transfers * route.transfer) + ' ＝ 共 ' + duration(current.elapsed);
+}
+function entry(item, index) {
+  const li = document.createElement('li');
+  const last = item.slots.at(-1);
+  li.append(element('em', index ? '第' + (historyList.length - index) + '次' : '当前'),
+    element('b', duration(item.minutes)), element('span', item.count + '次'),
+    element('span', last ? last.name : '未出发'), element('span', '余' + duration(item.spare)));
+  return li;
+}
+let historyList = [];
+function change(item, reset = false) {
+  if (!reset && historyList[0]?.minutes === item.minutes) return;
+  const current = plan(item.minutes, route);
+  historyList = reset ? [current] : [current, ...historyList];
+  for (const option of $('choices').children)
+    option.setAttribute('aria-pressed', String(option.id === 'm' + current.minutes));
+  $('count').replaceChildren(element('span', current.count), '次');
+  $('finish').textContent = clock(current.elapsed);
+  $('used').textContent = duration(current.elapsed);
+  $('spare').textContent = duration(current.spare);
+  $('fill').style.width = (100 * current.elapsed / current.minutes) + '%';
+  $('tip').textContent = current.need ? '再看一套还差 ' + duration(current.need) + '。' : '四套均可安排。';
+  drawStops(current);
+  $('history').replaceChildren(...historyList.map(entry));
+}
+$('reset').addEventListener('click', () => change(cases[0], true));
+change(cases[0], true);
+</script>
+</body></html>

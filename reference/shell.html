@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6ee"><link rel="icon" href="data:,">
+<title>周末看房拼线 · 棠里房产</title><style>%%CSS%%</style>
+</head>
+<body>
+<header><div class="wrap spread">
+  <div class="brand"><svg viewBox="0 0 44 40" aria-hidden="true"><path fill="currentColor" d="M1 16 16 3l15 13v20H20V23h-7v13H1z"/><path fill="#d96136" d="m20 5 5-4 17 15v20h-8V15z"/></svg><b id="brand"></b><span>带看助手</span></div>
+  <div class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22Q4 14 4 10a8 8 0 0 1 16 0q0 4-8 12Z"/><circle cx="12" cy="10" r="3"/></svg><span id="line"></span></div>
+</div></header>
+<main class="wrap">
+  <div class="intro spread">
+    <div><h1 id="title"></h1><p id="intro"></p></div>
+    <div class="rules">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>
+      <span>每套 <b>30</b> 分钟</span><i></i><span>转场 <b>10</b> 分钟</span><i></i><span>末站免转场</span>
+    </div>
+  </div>
+  <div class="planner">
+    <section class="settings">
+      <div class="spread"><h2>可用时间</h2>
+        <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 1 5M3 5v6h6"/></svg>重置</button>
+      </div>
+      <div id="choices" role="group" aria-label="可用分钟"></div>
+      <div id="result" aria-live="polite" aria-atomic="true">
+        <div class="spread totals"><div>最多可带看<strong id="count"></strong></div><div class="ending">结束时间<b id="finish"></b></div></div>
+        <div class="meter" aria-hidden="true"><span id="fill"></span></div>
+        <div class="spread balance"><span>已用 <b id="used"></b></span><span>空余 <b id="spare"></b></span></div>
+        <p id="tip"></p>
+      </div>
+    </section>
+    <section class="route">
+      <div class="spread"><h2>看房路线</h2><div class="legend"><span>可带看</span><span>未安排</span></div></div>
+      <div class="art">%%ART%%</div>
+      <ol id="axis" aria-label="沿途房源和各站看房时段"></ol>
+      <p id="breakdown"></p>
+    </section>
+  </div>
+  <section class="ledger">
+    <div class="spread"><h2>试算记录</h2><span>最新在前 · 重置后仅保留初始方案</span></div>
+    <ol id="history"></ol>
+  </section>
+</main>
+<script type="application/json" id="source">%%DATA%%</script>
+<script>%%APP%%</script>
+</body></html>

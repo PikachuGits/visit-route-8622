@@ -1,0 +1,45 @@
+<svg viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="手机布局标注稿">
+<style>
+ text{font-family:sans-serif;fill:#153e37;font-size:14px}
+ .small{font-size:12px}.label{font-size:17px;font-weight:bold}.white{fill:white}.dim{font-size:11px;fill:#bf4622}
+</style>
+<rect width="390" height="844" fill="#f6f6ee"/>
+<text x="12" y="34" class="label">棠里房产</text><text x="378" y="34" text-anchor="end">南岸滨河线</text>
+<path d="M0 54H390" stroke="#c6d9cd"/>
+<text x="12" y="93" style="font-size:28px;font-weight:bold">周末看房拼线</text>
+<text x="378" y="94" text-anchor="end" class="dim">390 × 844　边距 12</text>
+<text x="12" y="125">每套 30 分钟 ｜ 转场 10 分钟 ｜ 末站免转场</text>
+<g fill="white" stroke="#d7ded4">
+ <rect x="12" y="143" width="366" height="277" rx="17"/>
+ <rect x="12" y="433" width="366" height="303" rx="17"/>
+ <rect x="12" y="748" width="366" height="92" rx="17"/>
+ <rect x="28" y="195" width="105" height="44" rx="12" fill="#bf4622"/>
+ <rect x="142" y="195" width="105" height="44" rx="12"/>
+ <rect x="256" y="195" width="105" height="44" rx="12"/>
+</g>
+<text x="28" y="177" class="label">可用时间</text><text x="360" y="177" text-anchor="end">↺ 重置</text>
+<text x="225" y="177" class="dim" text-anchor="middle">三列等分 · 按钮高 44</text>
+<g text-anchor="middle"><text x="80" y="223" class="white">70分钟</text><text x="195" y="223">100分钟</text><text x="309" y="223">130分钟</text></g>
+<rect x="28" y="253" width="334" height="151" rx="16" fill="#154c42"/>
+<text x="44" y="284" class="white">最多可带看</text>
+<text x="44" y="328" style="font-size:46px;fill:#ffda80">N</text><text x="88" y="328" class="white">次</text>
+<text x="44" y="351" class="white">结束时间</text>
+<text x="201" y="289" class="white">已用　　　 XX分钟</text><text x="201" y="316" class="white">空余　　　 XX分钟</text>
+<path d="M201 336H346" stroke="#ffda80" stroke-width="8"/><text x="44" y="384" style="fill:#ffda80">下一站提示</text>
+<text x="28" y="465" class="label">看房路线</text><text x="360" y="465" class="small" text-anchor="end">● 可带看　○ 未安排</text>
+<rect x="13" y="482" width="364" height="120" fill="#d6ede4"/>
+<path d="M59 482V601M150 482V601M241 482V601M332 482V601" stroke="#8cbaa8" stroke-dasharray="6 3"/>
+<rect x="65" y="526" width="260" height="36" fill="white" rx="8"/>
+<text x="195" y="548" text-anchor="middle">完整河岸插图 · 宽 364 × 高约 120</text>
+<path d="M59 625H332" stroke="#a3b6a8" stroke-width="3" stroke-dasharray="6 5"/>
+<g fill="white" stroke="#bf4622" stroke-width="2">
+ <circle cx="59" cy="625" r="13"/><circle cx="150" cy="625" r="13"/><circle cx="241" cy="625" r="13"/><circle cx="332" cy="625" r="13"/>
+</g>
+<g text-anchor="middle">
+ <text x="59" y="659">栖桐里</text><text x="150" y="659">白帆公馆</text><text x="241" y="659">青石庭</text><text x="332" y="659">云湾花园</text>
+ <text x="195" y="680" class="dim">四段时间均不得挤出列宽 91 px</text>
+ <text x="195" y="720" class="small">看房分钟 ＋ 转场分钟 ＝ 总耗时</text>
+</g>
+<text x="28" y="780" class="label">试算记录</text><text x="362" y="780" class="dim" text-anchor="end">记录自然向下延伸</text>
+<text x="28" y="821" class="small">当前　　 可用分钟　　 次数　　 终点房源　　 空余分钟</text>
+</svg>

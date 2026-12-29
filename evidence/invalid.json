@@ -1,0 +1,133 @@
+[
+  {
+    "name": "编号重复",
+    "input": [
+      {
+        "id": "short",
+        "minutes": 70
+      },
+      {
+        "id": "short",
+        "minutes": 100
+      },
+      {
+        "id": "long",
+        "minutes": 130
+      }
+    ],
+    "exit": 1,
+    "error": "inputs/cases.json 第 3 行 样例 2 id 重复 short"
+  },
+  {
+    "name": "缺失编号",
+    "input": [
+      {
+        "minutes": 70
+      },
+      {
+        "id": "regular",
+        "minutes": 100
+      },
+      {
+        "id": "long",
+        "minutes": 130
+      }
+    ],
+    "exit": 1,
+    "error": "inputs/cases.json 第 2 行 样例 1 缺少字段 id"
+  },
+  {
+    "name": "缺失分钟",
+    "input": [
+      {
+        "id": "short",
+        "minutes": 70
+      },
+      {
+        "id": "regular",
+        "minutes": 100
+      },
+      {
+        "id": "long"
+      }
+    ],
+    "exit": 1,
+    "error": "inputs/cases.json 第 4 行 样例 3 缺少字段 minutes"
+  },
+  {
+    "name": "小数",
+    "input": [
+      {
+        "id": "short",
+        "minutes": 70
+      },
+      {
+        "id": "regular",
+        "minutes": 100.5
+      },
+      {
+        "id": "long",
+        "minutes": 130
+      }
+    ],
+    "exit": 1,
+    "error": "inputs/cases.json 第 3 行 样例 2 minutes 应为 1–240 的整数"
+  },
+  {
+    "name": "字符串",
+    "input": [
+      {
+        "id": "short",
+        "minutes": 70
+      },
+      {
+        "id": "regular",
+        "minutes": "100"
+      },
+      {
+        "id": "long",
+        "minutes": 130
+      }
+    ],
+    "exit": 1,
+    "error": "inputs/cases.json 第 3 行 样例 2 minutes 应为 1–240 的整数"
+  },
+  {
+    "name": "超域",
+    "input": [
+      {
+        "id": "short",
+        "minutes": 70
+      },
+      {
+        "id": "regular",
+        "minutes": 100
+      },
+      {
+        "id": "long",
+        "minutes": 241
+      }
+    ],
+    "exit": 1,
+    "error": "inputs/cases.json 第 4 行 样例 3 minutes 应为 1–240 的整数"
+  },
+  {
+    "name": "次序",
+    "input": [
+      {
+        "id": "short",
+        "minutes": 70
+      },
+      {
+        "id": "regular",
+        "minutes": 69
+      },
+      {
+        "id": "long",
+        "minutes": 130
+      }
+    ],
+    "exit": 1,
+    "error": "inputs/cases.json 第 3 行 样例 2 minutes 应严格递增"
+  }
+]

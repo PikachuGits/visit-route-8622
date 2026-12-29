@@ -1,0 +1,128 @@
+{
+  "id": "ignored",
+  "action": "Enter",
+  "minutes": 130,
+  "htmlHash": "592bccdf63055b4cb3f07216c04999afeaad0cc494f3e6eaf12ee56bc0c56955",
+  "actual": {
+    "selected": [
+      "70分钟"
+    ],
+    "count": "2次",
+    "used": "70分钟",
+    "spare": "0分钟",
+    "end": "10:10",
+    "tip": "再看一套还差 40分钟。",
+    "split": "看房 60分钟 ＋ 转场 10分钟 ＝ 共 70分钟",
+    "names": [
+      "栖桐里",
+      "白帆公馆",
+      "青石庭",
+      "云湾花园"
+    ],
+    "slots": [
+      "09:00–09:30",
+      "09:40–10:10",
+      "未安排",
+      "未安排"
+    ],
+    "included": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "history": [
+      [
+        "当前",
+        "70分钟",
+        "2次",
+        "白帆公馆",
+        "余0分钟"
+      ]
+    ],
+    "controls": [
+      "70分钟",
+      "100分钟",
+      "130分钟"
+    ],
+    "highlighted": [
+      "70分钟"
+    ],
+    "meter": 100,
+    "layout": "columns",
+    "width": 1280,
+    "height": 900,
+    "scrollWidth": 1280,
+    "external": [],
+    "problems": []
+  },
+  "expected": {
+    "selected": [
+      "130分钟"
+    ],
+    "count": "3次",
+    "used": "110分钟",
+    "spare": "20分钟",
+    "end": "10:50",
+    "tip": "再看一套还差 20分钟。",
+    "split": "看房 90分钟 ＋ 转场 20分钟 ＝ 共 110分钟",
+    "names": [
+      "栖桐里",
+      "白帆公馆",
+      "青石庭",
+      "云湾花园"
+    ],
+    "slots": [
+      "09:00–09:30",
+      "09:40–10:10",
+      "10:20–10:50",
+      "未安排"
+    ],
+    "included": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "history": [
+      [
+        "当前",
+        "130分钟",
+        "3次",
+        "青石庭",
+        "余20分钟"
+      ],
+      [
+        "第1次",
+        "70分钟",
+        "2次",
+        "白帆公馆",
+        "余0分钟"
+      ]
+    ],
+    "controls": [
+      "70分钟",
+      "100分钟",
+      "130分钟"
+    ],
+    "highlighted": [
+      "130分钟"
+    ],
+    "meter": 85,
+    "layout": "columns",
+    "width": 1280,
+    "height": 900,
+    "scrollWidth": 1280,
+    "external": [],
+    "problems": []
+  },
+  "first": {
+    "key": "selected",
+    "expected": [
+      "130分钟"
+    ],
+    "actual": [
+      "70分钟"
+    ]
+  }
+}

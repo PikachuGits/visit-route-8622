@@ -1,0 +1,113 @@
+{
+  "id": "none",
+  "action": "open",
+  "minutes": 29,
+  "htmlHash": "08e1cd14c253515f363b921d976a8876db26b82ec9e2b9b86e73b6d080212654",
+  "actual": {
+    "selected": [
+      "29分钟"
+    ],
+    "count": "0次",
+    "used": "0分钟",
+    "spare": "29分钟",
+    "end": "09:00",
+    "tip": "再看一套还差 1分钟。",
+    "split": "看房 0分钟 ＋ 转场 0分钟 ＝ 共 0分钟",
+    "names": [
+      "栖桐里",
+      "白帆公馆",
+      "青石庭",
+      "云湾花园"
+    ],
+    "slots": [
+      "未安排",
+      "未安排",
+      "未安排",
+      "未安排"
+    ],
+    "included": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "history": [
+      [
+        "当前",
+        "29分钟",
+        "0次",
+        "未出发",
+        "余29分钟"
+      ]
+    ],
+    "controls": [
+      "29分钟",
+      "100分钟",
+      "130分钟"
+    ],
+    "highlighted": [
+      "29分钟"
+    ],
+    "meter": 0,
+    "layout": "stack",
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "external": [],
+    "problems": []
+  },
+  "expected": {
+    "selected": [
+      "29分钟"
+    ],
+    "count": "0次",
+    "used": "0分钟",
+    "spare": "29分钟",
+    "end": "09:00",
+    "tip": "再看一套还差 1分钟。",
+    "split": "看房 0分钟 ＋ 转场 0分钟 ＝ 共 0分钟",
+    "names": [
+      "栖桐里",
+      "白帆公馆",
+      "青石庭",
+      "云湾花园"
+    ],
+    "slots": [
+      "未安排",
+      "未安排",
+      "未安排",
+      "未安排"
+    ],
+    "included": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "history": [
+      [
+        "当前",
+        "29分钟",
+        "0次",
+        "未出发",
+        "余29分钟"
+      ]
+    ],
+    "controls": [
+      "29分钟",
+      "100分钟",
+      "130分钟"
+    ],
+    "highlighted": [
+      "29分钟"
+    ],
+    "meter": 0,
+    "layout": "stack",
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "external": [],
+    "problems": []
+  },
+  "first": null
+}

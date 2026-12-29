@@ -1,0 +1,5 @@
+[
+  { "id": "short", "minutes": 70 },
+  { "id": "regular", "minutes": 100 },
+  { "id": "long", "minutes": 130 }
+]

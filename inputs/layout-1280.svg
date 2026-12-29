@@ -1,0 +1,52 @@
+<svg viewBox="0 0 1280 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="桌面布局标注稿">
+ <defs>
+  <pattern id="grid" width="190" height="247" patternUnits="userSpaceOnUse" x="440">
+   <rect x="41" y="33" width="108" height="214" fill="#98bfaf"/>
+   <path stroke="#689387" d="M95 0V247" stroke-dasharray="6 4"/>
+  </pattern>
+  <style>
+   text{font-family:sans-serif;font-size:16px;fill:#153e37}
+   .dim{font-size:14px;fill:#b34322}.caption{font-size:20px;font-weight:bold}.white{fill:#fff}
+  </style>
+ </defs>
+ <rect width="1280" height="900" fill="#f6f6ee"/>
+ <path stroke="#a3b6a8" d="M0 74H1280"/>
+ <text x="80" y="45" class="caption">棠里房产　｜　带看助手</text><text x="1200" y="45" text-anchor="end">定位图标 ＋ 线路名</text>
+ <text x="80" y="145" style="font-size:39px;font-weight:bold">周末看房拼线</text>
+ <text x="80" y="182">一句使用提示</text>
+ <text x="1200" y="182" text-anchor="end">时钟图标　每套 30 分钟　｜　转场 10 分钟　｜　末站免转场</text>
+ <g fill="#fff" stroke="#d7ded4">
+  <rect x="80" y="216" width="340" height="482" rx="22"/>
+  <rect x="440" y="216" width="760" height="482" rx="22"/>
+  <rect x="80" y="718" width="1120" height="118" rx="22"/>
+ </g>
+ <text x="103" y="262" class="caption">可用时间</text><text x="338" y="262">↺ 重置</text>
+ <rect x="103" y="288" width="93" height="51" rx="12" fill="#bf4622"/>
+ <g fill="none" stroke="#a3b6a8"><rect x="204" y="288" width="93" height="51" rx="12"/><rect x="305" y="288" width="93" height="51" rx="12"/></g>
+ <text x="122" y="320" class="white">70分钟</text><text x="216" y="320">100分钟</text><text x="317" y="320">130分钟</text>
+ <rect x="103" y="358" width="294" height="321" rx="16" fill="#154c42"/>
+ <text x="125" y="400" class="white">最多可带看</text><text x="125" y="468" style="font-size:64px;fill:#ffda80">N</text>
+ <text x="187" y="468" class="white">次</text><text x="376" y="468" text-anchor="end" class="white">结束时间</text>
+ <path stroke="#ffda80" stroke-width="10" d="M125 521H375"/>
+ <text x="125" y="577" class="white">已用 XX分钟</text><text x="375" y="577" class="white" text-anchor="end">空余 XX分钟</text>
+ <text x="125" y="649" style="fill:#ffda80">距离下一站还差多少分钟</text>
+ <text x="468" y="262" class="caption">看房路线</text><text x="1175" y="262" text-anchor="end">● 可带看　○ 未安排</text>
+ <rect x="440" y="286" width="760" height="249" fill="#d6ede4"/>
+ <rect x="440" y="286" width="760" height="249" fill="url(#grid)"/>
+ <rect x="581" y="383" width="478" height="46" rx="8" fill="#fff"/>
+ <text x="820" y="412" text-anchor="middle">river.svg 等比铺满　｜　每座楼对应下方一站</text>
+ <path d="M535 566H1105" stroke="#a3b6a8" stroke-width="3" stroke-dasharray="6 5"/>
+ <g fill="#fff" stroke="#bf4622" stroke-width="3"><circle cx="535" cy="566" r="15"/><circle cx="725" cy="566" r="15"/><circle cx="915" cy="566" r="15"/><circle cx="1105" cy="566" r="15"/></g>
+ <g text-anchor="middle">
+  <text x="535" y="602">栖桐里</text><text x="725" y="602">白帆公馆</text><text x="915" y="602">青石庭</text><text x="1105" y="602">云湾花园</text>
+  <text x="820" y="630" class="dim">节点等分四列 · 编号下方展示站名及起止时刻或“未安排”</text>
+  <text x="820" y="681">看房分钟 ＋ 转场分钟 ＝ 总耗时</text>
+ </g>
+ <text x="106" y="761" class="caption">试算记录</text><text x="1176" y="761" text-anchor="end">最新在前 · 重置后仅保留初始方案</text>
+ <text x="106" y="808">当前</text><text x="208" y="808">可用分钟</text><text x="453" y="808">带看次数</text><text x="698" y="808">终点房源</text><text x="1108" y="808">空余分钟</text>
+ <g stroke="#bf4622" fill="none">
+ <path d="M80 196V210M420 196V210M440 196V210M1200 196V210M80 204H420M440 204H1200M80 858H1200"/>
+ </g>
+ <g text-anchor="middle"><text x="250" y="202" class="dim">340</text><text x="430" y="195" class="dim">20</text><text x="820" y="202" class="dim">760</text>
+ <text x="640" y="881" class="dim">1280 × 900　/　内容宽 1120　/　两侧各 80　/　历史往下延伸</text></g>
+</svg>

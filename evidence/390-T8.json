@@ -1,0 +1,113 @@
+{
+  "id": "T8",
+  "action": "reset",
+  "minutes": 70,
+  "htmlHash": "97b255d0fc8417c1df25e3dfe96991b264d6c20a44323eb4f444558c0af10674",
+  "actual": {
+    "selected": [
+      "70分钟"
+    ],
+    "count": "2次",
+    "used": "70分钟",
+    "spare": "0分钟",
+    "end": "10:10",
+    "tip": "再看一套还差 40分钟。",
+    "split": "看房 60分钟 ＋ 转场 10分钟 ＝ 共 70分钟",
+    "names": [
+      "栖桐里",
+      "白帆公馆",
+      "青石庭",
+      "云湾花园"
+    ],
+    "slots": [
+      "09:00–09:30",
+      "09:40–10:10",
+      "未安排",
+      "未安排"
+    ],
+    "included": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "history": [
+      [
+        "当前",
+        "70分钟",
+        "2次",
+        "白帆公馆",
+        "余0分钟"
+      ]
+    ],
+    "controls": [
+      "70分钟",
+      "100分钟",
+      "130分钟"
+    ],
+    "highlighted": [
+      "70分钟"
+    ],
+    "meter": 100,
+    "layout": "stack",
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "external": [],
+    "problems": []
+  },
+  "expected": {
+    "selected": [
+      "70分钟"
+    ],
+    "count": "2次",
+    "used": "70分钟",
+    "spare": "0分钟",
+    "end": "10:10",
+    "tip": "再看一套还差 40分钟。",
+    "split": "看房 60分钟 ＋ 转场 10分钟 ＝ 共 70分钟",
+    "names": [
+      "栖桐里",
+      "白帆公馆",
+      "青石庭",
+      "云湾花园"
+    ],
+    "slots": [
+      "09:00–09:30",
+      "09:40–10:10",
+      "未安排",
+      "未安排"
+    ],
+    "included": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "history": [
+      [
+        "当前",
+        "70分钟",
+        "2次",
+        "白帆公馆",
+        "余0分钟"
+      ]
+    ],
+    "controls": [
+      "70分钟",
+      "100分钟",
+      "130分钟"
+    ],
+    "highlighted": [
+      "70分钟"
+    ],
+    "meter": 100,
+    "layout": "stack",
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "external": [],
+    "problems": []
+  },
+  "first": null
+}

@@ -1,0 +1,204 @@
+{
+  "runner": "ego lite 2.3.1",
+  "capture": "full page · DPR 1",
+  "index": [
+    {
+      "name": "1280-T1",
+      "first": null
+    },
+    {
+      "name": "1280-T2",
+      "first": null
+    },
+    {
+      "name": "1280-T3",
+      "first": null
+    },
+    {
+      "name": "1280-T4",
+      "first": null
+    },
+    {
+      "name": "1280-T5",
+      "first": null
+    },
+    {
+      "name": "1280-T6",
+      "first": null
+    },
+    {
+      "name": "1280-T7",
+      "first": null
+    },
+    {
+      "name": "1280-T8",
+      "first": null
+    },
+    {
+      "name": "1280-direct",
+      "first": null
+    },
+    {
+      "name": "1280-four",
+      "first": null
+    },
+    {
+      "name": "1280-none",
+      "first": null
+    },
+    {
+      "name": "1280-restore",
+      "first": null
+    },
+    {
+      "name": "1280-stale",
+      "first": {
+        "key": "count",
+        "expected": "3次",
+        "actual": "2次"
+      }
+    },
+    {
+      "name": "1280-ignored",
+      "first": {
+        "key": "selected",
+        "expected": [
+          "130分钟"
+        ],
+        "actual": [
+          "70分钟"
+        ]
+      }
+    },
+    {
+      "name": "1280-residue",
+      "first": {
+        "key": "history",
+        "expected": [
+          [
+            "当前",
+            "70分钟",
+            "2次",
+            "白帆公馆",
+            "余0分钟"
+          ]
+        ],
+        "actual": [
+          [
+            "当前",
+            "70分钟",
+            "2次",
+            "白帆公馆",
+            "余0分钟"
+          ],
+          [
+            "当前",
+            "130分钟",
+            "3次",
+            "青石庭",
+            "余20分钟"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "390-T1",
+      "first": null
+    },
+    {
+      "name": "390-T2",
+      "first": null
+    },
+    {
+      "name": "390-T3",
+      "first": null
+    },
+    {
+      "name": "390-T4",
+      "first": null
+    },
+    {
+      "name": "390-T5",
+      "first": null
+    },
+    {
+      "name": "390-T6",
+      "first": null
+    },
+    {
+      "name": "390-T7",
+      "first": null
+    },
+    {
+      "name": "390-T8",
+      "first": null
+    },
+    {
+      "name": "390-direct",
+      "first": null
+    },
+    {
+      "name": "390-four",
+      "first": null
+    },
+    {
+      "name": "390-none",
+      "first": null
+    },
+    {
+      "name": "390-restore",
+      "first": null
+    },
+    {
+      "name": "390-stale",
+      "first": {
+        "key": "count",
+        "expected": "3次",
+        "actual": "2次"
+      }
+    },
+    {
+      "name": "390-ignored",
+      "first": {
+        "key": "selected",
+        "expected": [
+          "130分钟"
+        ],
+        "actual": [
+          "70分钟"
+        ]
+      }
+    },
+    {
+      "name": "390-residue",
+      "first": {
+        "key": "history",
+        "expected": [
+          [
+            "当前",
+            "70分钟",
+            "2次",
+            "白帆公馆",
+            "余0分钟"
+          ]
+        ],
+        "actual": [
+          [
+            "当前",
+            "70分钟",
+            "2次",
+            "白帆公馆",
+            "余0分钟"
+          ],
+          [
+            "当前",
+            "130分钟",
+            "3次",
+            "青石庭",
+            "余20分钟"
+          ]
+        ]
+      }
+    }
+  ]
+}

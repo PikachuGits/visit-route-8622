@@ -1,0 +1,19 @@
+{
+  "name": "riverside-tours",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node reference/build.mjs",
+    "preview": "node reference/preview.mjs",
+    "test": "node rubric/replay.mjs",
+    "check": "node verify.mjs --records-only",
+    "pretest": "node reference/build.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}
